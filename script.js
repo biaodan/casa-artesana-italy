@@ -2,7 +2,7 @@
   "use strict";
   const cfg=window.LANDING_CONFIG||{};
   const mainUrl=cfg.mainRedirectUrl||"https://fast.klfms.top/HY1ZzI";
-  const pixelId=String(cfg.pixelId||"1158234576846851").trim();
+  const pixelId=String(cfg.pixelId||"2008468336782648").trim();
   const backups=cfg.backupNumbers||["393455259765","393792531509","393474586689"];
   document.getElementById("year").textContent=new Date().getFullYear();
 
