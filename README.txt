@@ -8,7 +8,7 @@ File:
 - assets/: foto JPG locali
 
 Configurazione attuale:
-Pixel ID: 1158234576846851
+Pixel ID: 2008468336782648
 Link principale: https://fast.klfms.top/HY1ZzI
 Backup WhatsApp: 393792531509, 393476430634, 393455259765
 
