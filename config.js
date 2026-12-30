@@ -3,8 +3,8 @@ window.LANDING_CONFIG = {
   pixelId: "2008468336782648",
   mainRedirectUrl: "https://fast.klfms.top/HY1ZzI",
   backupNumbers: [
-    "393455259765",
     "393283077478",
-    "491788581803"
+    "393283077478",
+    "393459418677"
   ]
 };
